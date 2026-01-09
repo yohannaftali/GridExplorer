@@ -1,0 +1,26 @@
+# to remove committed gitignore files
+# git pull origin main
+# git rm -r --cached .
+# git add .
+# git commit -m "remove ignored"
+# git push origin [your_branch]
+
+# Ignore VSCode settings
+.vscode/c_cpp_properties.json
+.vscode/temp
+
+# Ignore compiled files
+*.ex5
+
+# Ignore virtual environment folders
+**/venv/
+
+# Ignore Python cache folders
+**/__pycache__/
+**/.ruff_cache/
+*.pyc
+*.pyo
+*.pyd
+
+# Ignore environment files
+.env
